@@ -1,0 +1,102 @@
+name: Analytics CI
+
+on:
+  push:
+    branches: ["feature/product-analytics", "master"]
+  pull_request:
+    branches: ["master"]
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: |
+          pip install --quiet matplotlib pandas pytest
+
+      - name: Verify SQLite database exists
+        run: |
+          test -f shiptivity.db || { echo "ERROR: shiptivity.db not found"; exit 1; }
+          sqlite3 shiptivity.db ".tables"
+
+      - name: Verify database schema
+        run: |
+          sqlite3 shiptivity.db "SELECT COUNT(*) FROM user;"
+          sqlite3 shiptivity.db "SELECT COUNT(*) FROM login_history;"
+          sqlite3 shiptivity.db "SELECT COUNT(*) FROM card;"
+          sqlite3 shiptivity.db "SELECT COUNT(*) FROM card_change_history;"
+
+      - name: Execute SQL queries
+        run: |
+          mkdir -p analytics/results
+          sqlite3 -csv -header shiptivity.db < analytics/queries/daily_active_users.sql      > analytics/results/daily_active_users.csv
+          sqlite3 -csv -header shiptivity.db < analytics/queries/before_after_comparison.sql > analytics/results/before_after_comparison.csv
+          sqlite3 -csv -header shiptivity.db < analytics/queries/card_status_changes.sql     > analytics/results/card_status_changes.csv
+          sqlite3 -csv -header shiptivity.db < analytics/queries/task_completion_analysis.sql > analytics/results/task_completion_analysis.csv
+          echo "Query results:"
+          cat analytics/results/before_after_comparison.csv
+
+      - name: Validate CSV outputs
+        run: |
+          test -s analytics/results/daily_active_users.csv      || { echo "FAIL: daily_active_users.csv empty"; exit 1; }
+          test -s analytics/results/before_after_comparison.csv || { echo "FAIL: before_after_comparison.csv empty"; exit 1; }
+          test -s analytics/results/card_status_changes.csv      || { echo "FAIL: card_status_changes.csv empty"; exit 1; }
+          echo "All CSV files present and non-empty."
+
+      - name: Generate charts
+        run: |
+          mkdir -p analytics/charts
+          python3 analytics/scripts/generate_charts.py
+
+      - name: Validate chart outputs
+        run: |
+          test -f analytics/charts/daily_active_users.png     || { echo "FAIL: daily_active_users.png missing"; exit 1; }
+          test -f analytics/charts/before_after_comparison.png || { echo "FAIL: before_after_comparison.png missing"; exit 1; }
+          test -f analytics/charts/card_status_changes.png    || { echo "FAIL: card_status_changes.png missing"; exit 1; }
+          echo "All chart files present."
+
+      - name: Run automated tests
+        run: |
+          python3 -m pytest analytics/tests/test_analytics.py -v --tb=short
+
+      - name: Validate SQL query files exist
+        run: |
+          test -f analytics/queries/daily_active_users.sql      || exit 1
+          test -f analytics/queries/before_after_comparison.sql || exit 1
+          test -f analytics/queries/card_status_changes.sql     || exit 1
+          test -f analytics/queries/task_completion_analysis.sql || exit 1
+          echo "All query files present."
+
+      - name: Validate report files exist
+        run: |
+          test -f analytics/reports/analytics_report.md         || exit 1
+          test -f analytics/reports/feature_recommendations.md  || exit 1
+          test -f analytics/reports/customer_feedback_analysis.md || exit 1
+          test -f analytics/reports/data_dictionary.md          || exit 1
+          echo "All report files present."
+
+      - name: Count feature recommendations
+        run: |
+          COUNT=$(grep -c "^## Feature Recommendation" analytics/reports/feature_recommendations.md)
+          test "$COUNT" -eq 3 || { echo "FAIL: Expected 3 feature recommendations, found $COUNT"; exit 1; }
+          echo "Feature recommendation count: $COUNT (PASS)"
+
+      - name: Upload analytics artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shiptivitas-analytics
+          path: |
+            analytics/results/
+            analytics/charts/
+            analytics/reports/
+          retention-days: 30

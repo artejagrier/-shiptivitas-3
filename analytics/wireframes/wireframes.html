@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiptivitas — Feature Wireframes</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #F5F6FA; color: #2C3E50; }
+  h1 { background: #2C3E50; color: white; padding: 24px 32px; font-size: 1.3rem; }
+  h1 span { color: #E8773B; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+  .wireframe { background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.08);
+               margin-bottom: 48px; overflow: hidden; }
+  .wireframe-header { background: #34495E; color: white; padding: 16px 24px; }
+  .wireframe-header h2 { font-size: 1.0rem; font-weight: 600; }
+  .wireframe-header p { font-size: 0.82rem; opacity: 0.8; margin-top: 4px; }
+  .wireframe-body { padding: 24px; }
+  .note { background: #FFF3CD; border-left: 4px solid #F39C12; padding: 10px 14px;
+          font-size: 0.82rem; margin-bottom: 20px; border-radius: 0 4px 4px 0; }
+
+  /* ── Shared Kanban skeleton ── */
+  .kb-chrome { border: 2px solid #BDC3C7; border-radius: 6px; overflow: hidden; }
+  .kb-topbar { background: #2C3E50; color: white; padding: 8px 14px; font-size: 0.8rem;
+               display: flex; align-items: center; gap: 12px; }
+  .kb-topbar .dot { width:12px; height:12px; border-radius:50%; display:inline-block; }
+  .kb-topbar .title { flex:1; text-align:center; font-weight:600; letter-spacing:.5px; }
+  .kb-cols { display: flex; gap: 0; border-top: 1px solid #BDC3C7; }
+  .kb-col { flex: 1; border-right: 1px solid #BDC3C7; }
+  .kb-col:last-child { border-right: none; }
+  .kb-col-head { background: #ECF0F1; padding: 8px 12px; font-size: 0.75rem;
+                 font-weight: 700; text-transform: uppercase; letter-spacing: .4px;
+                 border-bottom: 1px solid #BDC3C7; }
+  .kb-col-body { padding: 8px; min-height: 180px; background: #FAFAFA; }
+  .kb-card { background: white; border: 1px solid #D5DBDB; border-radius: 4px;
+             padding: 8px 10px; margin-bottom: 6px; font-size: 0.75rem; cursor: pointer;
+             transition: box-shadow .15s; }
+  .kb-card:hover { box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+  .kb-card.alert { border-left: 3px solid #E74C3C; }
+  .kb-card.priority-high { border-left: 3px solid #E74C3C; }
+  .kb-card.priority-med  { border-left: 3px solid #F39C12; }
+  .kb-card.priority-low  { border-left: 3px solid #2ECC71; }
+  .badge { display:inline-block; padding:2px 7px; border-radius:10px; font-size:.68rem;
+           font-weight:600; margin-left:4px; vertical-align:middle; }
+  .badge-red   { background:#FDEAEA; color:#E74C3C; }
+  .badge-orange{ background:#FEF5E7; color:#E67E22; }
+  .badge-green { background:#EAFAF1; color:#27AE60; }
+  .badge-blue  { background:#EBF5FB; color:#2980B9; }
+  .stall-banner { background:#FDEAEA; border:1px solid #E74C3C; border-radius:4px;
+                  padding:6px 10px; font-size:.72rem; color:#C0392B; margin-bottom:6px; }
+
+  /* ── Digest panel ── */
+  .digest { border: 2px solid #BDC3C7; border-radius:6px; overflow:hidden; max-width:420px;
+            margin:0 auto; }
+  .digest-header { background:#2C3E50; color:white; padding:12px 16px; font-size:.85rem; font-weight:600; }
+  .digest-section { padding:12px 16px; border-bottom:1px solid #ECF0F1; font-size:.78rem; }
+  .digest-section h3 { font-size:.72rem; text-transform:uppercase; letter-spacing:.4px;
+                       color:#7F8C8D; margin-bottom:8px; }
+  .digest-row { display:flex; align-items:center; gap:8px; margin-bottom:5px; }
+  .digest-icon { width:20px; height:20px; border-radius:50%; display:flex;
+                 align-items:center; justify-content:center; font-size:.7rem; flex-shrink:0; }
+  .digest-cta { background:#E8773B; color:white; text-align:center; padding:10px;
+                font-size:.8rem; font-weight:600; cursor:pointer; }
+
+  /* ── Triage ── */
+  .triage-toolbar { background:#ECF0F1; padding:8px 12px; display:flex; gap:8px;
+                    align-items:center; border-bottom:1px solid #BDC3C7; font-size:.75rem; }
+  .triage-btn { padding:4px 10px; border-radius:3px; border:1px solid #BDC3C7; cursor:pointer;
+                background:white; font-size:.72rem; }
+  .triage-btn.active { background:#2C3E50; color:white; border-color:#2C3E50; }
+  .triage-card { background:white; border:1px solid #D5DBDB; border-radius:4px; padding:8px 10px;
+                 margin-bottom:6px; font-size:.75rem; display:flex; align-items:center; gap:8px; }
+  .triage-check { width:14px; height:14px; border:2px solid #BDC3C7; border-radius:3px; flex-shrink:0; }
+  .priority-select { font-size:.7rem; padding:2px 4px; border:1px solid #BDC3C7;
+                     border-radius:3px; background:white; }
+  .archive-btn { margin-left:auto; font-size:.68rem; color:#E74C3C; cursor:pointer;
+                 padding:2px 6px; border:1px solid #E74C3C; border-radius:3px; }
+
+  /* ── Flow steps ── */
+  .flow { display:flex; gap:0; align-items:stretch; flex-wrap:wrap; margin-top:20px; }
+  .flow-step { flex:1; min-width:160px; background:#F8F9FA; border:1px solid #BDC3C7;
+               border-right:none; padding:12px 14px; font-size:.76rem; position:relative; }
+  .flow-step:last-child { border-right:1px solid #BDC3C7; }
+  .flow-step::after { content:'→'; position:absolute; right:-10px; top:50%;
+                      transform:translateY(-50%); background:white; padding:0 2px;
+                      font-size:.9rem; color:#7F8C8D; z-index:1; }
+  .flow-step:last-child::after { display:none; }
+  .flow-num { width:20px; height:20px; border-radius:50%; background:#2C3E50; color:white;
+              font-size:.7rem; display:flex; align-items:center; justify-content:center;
+              margin-bottom:6px; font-weight:700; }
+  .flow-title { font-weight:700; margin-bottom:4px; color:#2C3E50; font-size:.78rem; }
+
+  .section-label { font-size:.82rem; font-weight:700; color:#7F8C8D; text-transform:uppercase;
+                   letter-spacing:.5px; margin:20px 0 10px; }
+</style>
+</head>
+<body>
+<h1>Shiptivitas — Feature <span>Wireframes</span> &amp; User Flows</h1>
+<div class="container">
+
+<!-- ══════════════════════════════════════════════════════════
+     WIREFRAME 1 — SMART STALL ALERTS
+════════════════════════════════════════════════════════════ -->
+<div class="wireframe">
+  <div class="wireframe-header">
+    <h2>Feature 1 — Smart Stall Alerts ("Needs Attention" Banner)</h2>
+    <p>Surfaces cards stuck in in-progress beyond a configurable threshold directly on the Kanban board.</p>
+  </div>
+  <div class="wireframe-body">
+    <div class="note">
+      <strong>Wireframe note:</strong> Cards with an orange badge have been in-progress for &gt;7 days.
+      A red banner at the top of the In Progress column calls attention before users begin their session.
+      No navigation change — the alert lives within the existing board.
+    </div>
+
+    <div class="kb-chrome">
+      <div class="kb-topbar">
+        <span class="dot" style="background:#E74C3C"></span>
+        <span class="dot" style="background:#F39C12"></span>
+        <span class="dot" style="background:#2ECC71"></span>
+        <span class="title">SHIPTIVITAS — Kanban Board</span>
+      </div>
+      <div class="kb-cols">
+        <!-- Backlog -->
+        <div class="kb-col">
+          <div class="kb-col-head">Backlog <span class="badge badge-blue">8</span></div>
+          <div class="kb-col-body">
+            <div class="kb-card">Carroll, Lindgren &amp; Schoen<br><small style="color:#95A5A6">Added 3 days ago</small></div>
+            <div class="kb-card">Russel &amp; Wilderman<br><small style="color:#95A5A6">Added 5 days ago</small></div>
+            <div class="kb-card">Waelchi-Haag<br><small style="color:#95A5A6">Added 7 days ago</small></div>
+            <div class="kb-card" style="color:#95A5A6; text-align:center; border-style:dashed">+ 5 more</div>
+          </div>
+        </div>
+        <!-- In Progress -->
+        <div class="kb-col">
+          <div class="kb-col-head">In Progress <span class="badge badge-orange">6</span></div>
+          <div class="kb-col-body">
+            <div class="stall-banner">⚠ 2 cards stalled &gt;7 days — action needed</div>
+            <div class="kb-card alert">
+              Leuschke Group <span class="badge badge-red">12 days</span>
+              <br><small style="color:#E74C3C">⚠ Stalled — last moved Jun 28</small>
+            </div>
+            <div class="kb-card alert">
+              Jacobson, Mertz &amp; Kiehn <span class="badge badge-orange">8 days</span>
+              <br><small style="color:#E67E22">⚠ Stalled — last moved Jul 4</small>
+            </div>
+            <div class="kb-card">Mayert-Lesch<br><small style="color:#95A5A6">In progress 2 days</small></div>
+            <div class="kb-card">Skiles-Adams<br><small style="color:#95A5A6">In progress 1 day</small></div>
+          </div>
+        </div>
+        <!-- Complete -->
+        <div class="kb-col">
+          <div class="kb-col-head">Complete <span class="badge badge-green">12</span></div>
+          <div class="kb-col-body">
+            <div class="kb-card">Kunde Group<br><small style="color:#27AE60">✓ Completed Jul 7</small></div>
+            <div class="kb-card">Luettgen-Kling<br><small style="color:#27AE60">✓ Completed Jul 5</small></div>
+            <div class="kb-card">Sanford Ltd<br><small style="color:#27AE60">✓ Completed Jul 3</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label">User Flow</div>
+    <div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div class="flow-title">Card Ages</div>Card sits in in-progress beyond threshold (default 7 days)</div>
+      <div class="flow-step"><div class="flow-num">2</div><div class="flow-title">Banner Appears</div>Red stall banner added to top of In Progress column</div>
+      <div class="flow-step"><div class="flow-num">3</div><div class="flow-title">User Sees Alert</div>User opens board; stalled cards are highlighted with age badge</div>
+      <div class="flow-step"><div class="flow-num">4</div><div class="flow-title">User Acts</div>Moves card to complete or back to backlog, clearing the alert</div>
+      <div class="flow-step"><div class="flow-num">5</div><div class="flow-title">Banner Clears</div>Stall banner removed; completion event recorded in card_change_history</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     WIREFRAME 2 — DAILY DIGEST
+════════════════════════════════════════════════════════════ -->
+<div class="wireframe">
+  <div class="wireframe-header">
+    <h2>Feature 2 — Daily Digest (Personal Productivity Summary)</h2>
+    <p>Morning email or in-app notification showing each user their personal activity, stalled cards, and next suggested action.</p>
+  </div>
+  <div class="wireframe-body">
+    <div class="note">
+      <strong>Wireframe note:</strong> This shows the in-app digest panel.
+      An email version would use the same structure. The CTA button links directly to the board,
+      reducing friction to return visit.
+    </div>
+
+    <div class="digest">
+      <div class="digest-header">📋 Your Shiptivitas Summary — Thursday, Jul 12</div>
+      <div class="digest-section">
+        <h3>✅ Completed This Week</h3>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#EAFAF1;color:#27AE60">✓</div>
+          Kunde Group — marked complete Jul 10
+        </div>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#EAFAF1;color:#27AE60">✓</div>
+          Luettgen-Kling — marked complete Jul 11
+        </div>
+      </div>
+      <div class="digest-section">
+        <h3>⏳ In Progress (3 cards)</h3>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#FDEAEA;color:#E74C3C">!</div>
+          Leuschke Group — <strong>12 days</strong> in progress
+        </div>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#FEF5E7;color:#E67E22">~</div>
+          Jacobson, Mertz &amp; Kiehn — 8 days
+        </div>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#EBF5FB;color:#2980B9">→</div>
+          Mayert-Lesch — 2 days
+        </div>
+      </div>
+      <div class="digest-section">
+        <h3>📌 Suggested Next: Top Backlog Item</h3>
+        <div class="digest-row">
+          <div class="digest-icon" style="background:#EBF5FB;color:#2980B9">▶</div>
+          Carroll, Lindgren &amp; Schoen — Priority 1 in backlog
+        </div>
+      </div>
+      <div class="digest-section" style="border-bottom:none">
+        <h3>👥 Team Activity Today</h3>
+        <div style="color:#7F8C8D; font-size:.74rem">3 cards moved · 1 completed · 2 users active</div>
+      </div>
+      <div class="digest-cta">Open My Board →</div>
+    </div>
+
+    <div class="section-label">User Flow</div>
+    <div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div class="flow-title">Nightly Job</div>Scheduled query at 7am user time against card_change_history and card tables</div>
+      <div class="flow-step"><div class="flow-num">2</div><div class="flow-title">Digest Built</div>System assembles personalised summary: completions, in-progress, top backlog</div>
+      <div class="flow-step"><div class="flow-num">3</div><div class="flow-title">Notification Sent</div>Email delivered + in-app badge incremented</div>
+      <div class="flow-step"><div class="flow-num">4</div><div class="flow-title">User Reads</div>User reads digest (email or in-app panel)</div>
+      <div class="flow-step"><div class="flow-num">5</div><div class="flow-title">Returns to App</div>CTA button opens board — return visit recorded as DAU</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     WIREFRAME 3 — BACKLOG TRIAGE MODE
+════════════════════════════════════════════════════════════ -->
+<div class="wireframe">
+  <div class="wireframe-header">
+    <h2>Feature 3 — Backlog Triage Mode (Priority Scoring &amp; Quick-Archive)</h2>
+    <p>Allows users to assign priorities, set due dates, and archive stale cards directly from the backlog column.</p>
+  </div>
+  <div class="wireframe-body">
+    <div class="note">
+      <strong>Wireframe note:</strong> A "Triage Mode" toggle activates extended controls in the backlog column only.
+      Checkboxes enable bulk-archive. Priority dropdowns are inline on each card.
+      This does not change the existing drag-and-drop behaviour.
+    </div>
+
+    <div class="kb-chrome">
+      <div class="kb-topbar">
+        <span class="dot" style="background:#E74C3C"></span>
+        <span class="dot" style="background:#F39C12"></span>
+        <span class="dot" style="background:#2ECC71"></span>
+        <span class="title">SHIPTIVITAS — Kanban Board</span>
+        <span style="font-size:.72rem; background:#E8773B; padding:3px 8px; border-radius:3px; cursor:pointer">
+          ⚙ Triage Mode: ON
+        </span>
+      </div>
+      <div class="kb-cols">
+        <!-- Backlog with triage controls -->
+        <div class="kb-col" style="flex:1.4">
+          <div class="kb-col-head">
+            Backlog <span class="badge badge-blue">8</span>
+            <span style="float:right; font-size:.68rem; color:#E8773B; cursor:pointer">Sort by Priority ▼</span>
+          </div>
+          <div class="triage-toolbar">
+            <span>Sort:</span>
+            <button class="triage-btn active">Priority</button>
+            <button class="triage-btn">Due Date</button>
+            <button class="triage-btn">Age</button>
+            <span style="margin-left:auto; color:#E74C3C; cursor:pointer; font-size:.72rem">Archive Selected (0)</span>
+          </div>
+          <div class="kb-col-body" style="padding:8px">
+            <div class="triage-card">
+              <div class="triage-check"></div>
+              <div style="flex:1">Carroll, Lindgren<br><small style="color:#95A5A6">Added 3 days ago</small></div>
+              <select class="priority-select">
+                <option selected>🔴 High</option><option>🟡 Med</option><option>🟢 Low</option>
+              </select>
+              <span class="archive-btn">Archive</span>
+            </div>
+            <div class="triage-card">
+              <div class="triage-check"></div>
+              <div style="flex:1">Russel &amp; Wilderman<br><small style="color:#95A5A6">Added 5 days ago</small></div>
+              <select class="priority-select">
+                <option>🔴 High</option><option selected>🟡 Med</option><option>🟢 Low</option>
+              </select>
+              <span class="archive-btn">Archive</span>
+            </div>
+            <div class="triage-card" style="opacity:.5">
+              <div class="triage-check" style="background:#F0F0F0; border-color:#ccc"></div>
+              <div style="flex:1"><s>Waelchi-Haag</s><br><small style="color:#BDC3C7">Archived Jul 10</small></div>
+              <span style="font-size:.68rem; color:#27AE60; margin-left:auto; cursor:pointer">Restore</span>
+            </div>
+            <div class="triage-card">
+              <div class="triage-check"></div>
+              <div style="flex:1">Mayert-Lesch<br><small style="color:#95A5A6">Added 7 days ago — no priority</small></div>
+              <select class="priority-select">
+                <option selected value="">— Set —</option>
+                <option>🔴 High</option><option>🟡 Med</option><option>🟢 Low</option>
+              </select>
+              <span class="archive-btn">Archive</span>
+            </div>
+          </div>
+        </div>
+        <!-- In Progress (normal) -->
+        <div class="kb-col">
+          <div class="kb-col-head">In Progress <span class="badge badge-orange">4</span></div>
+          <div class="kb-col-body">
+            <div class="kb-card priority-high">Leuschke Group<br><small style="color:#E74C3C">🔴 High · 12 days</small></div>
+            <div class="kb-card priority-med">Jacobson, Mertz<br><small style="color:#E67E22">🟡 Med · 8 days</small></div>
+          </div>
+        </div>
+        <!-- Complete (normal) -->
+        <div class="kb-col">
+          <div class="kb-col-head">Complete <span class="badge badge-green">12</span></div>
+          <div class="kb-col-body">
+            <div class="kb-card">Kunde Group<br><small style="color:#27AE60">✓ Jul 10</small></div>
+            <div class="kb-card">Luettgen-Kling<br><small style="color:#27AE60">✓ Jul 11</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label">User Flow</div>
+    <div class="flow">
+      <div class="flow-step"><div class="flow-num">1</div><div class="flow-title">Enable Triage</div>User clicks "Triage Mode" toggle in board toolbar</div>
+      <div class="flow-step"><div class="flow-num">2</div><div class="flow-title">Sort Backlog</div>User sorts by Priority or Due Date to surface most important items</div>
+      <div class="flow-step"><div class="flow-num">3</div><div class="flow-title">Assign Priority</div>User sets High / Med / Low on each card via inline dropdown</div>
+      <div class="flow-step"><div class="flow-num">4</div><div class="flow-title">Archive Stale</div>User checks old cards and clicks "Archive Selected" — soft delete</div>
+      <div class="flow-step"><div class="flow-num">5</div><div class="flow-title">Cleaner Board</div>Backlog shows only actionable items; priority order guides next pick-up</div>
+    </div>
+  </div>
+</div>
+
+<p style="text-align:center; color:#95A5A6; font-size:.78rem; margin-top:16px; padding-bottom:32px">
+  Wireframes are low-fidelity concepts for discussion purposes only. Not production UI.
+</p>
+</div>
+</body>
+</html>

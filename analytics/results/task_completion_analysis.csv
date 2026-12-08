@@ -1,0 +1,4 @@
+period,start_date,end_date,total_completions,active_completion_days,avg_daily_completions
+"Full post-release period",2018-09-03,2019-02-01,103,56,1.84
+"Early post-release (Jun–Aug 2018)",2018-06-02,2018-08-31,,0,
+"Late post-release (Sep 2018–Feb 2019)",2018-09-01,2019-02-01,,56,1.84

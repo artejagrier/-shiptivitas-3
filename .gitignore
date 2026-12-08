@@ -1,0 +1,7 @@
+analytics/.venv/
+analytics/__pycache__/
+analytics/tests/__pycache__/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.DS_Store

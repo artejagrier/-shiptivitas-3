@@ -1,0 +1,287 @@
+change_date,card_id,card_name,from_status,to_status,status_changes
+2018-06-28,24,"Okuneva, Reynolds and Buckridge",backlog,in-progress,1
+2018-07-07,83,"Langosh, Hahn and Ullrich",backlog,in-progress,1
+2018-07-08,128,"Wisozk, Ferry and Padberg",backlog,in-progress,1
+2018-07-20,66,Beatty-Wisozk,backlog,in-progress,1
+2018-07-21,45,Schmitt-Collier,backlog,in-progress,1
+2018-07-25,18,"Schoen, Streich and Wolff",backlog,in-progress,1
+2018-08-02,55,Roberts-Willms,backlog,in-progress,1
+2018-08-05,121,"Schaefer LLC",backlog,in-progress,1
+2018-08-09,111,"Lehner PLC",backlog,in-progress,1
+2018-08-11,90,Olson-Jacobson,backlog,in-progress,1
+2018-08-23,11,Hettinger-Parker,backlog,in-progress,1
+2018-08-24,53,"Leuschke Ltd",backlog,in-progress,1
+2018-08-28,130,"Hessel Group",backlog,in-progress,1
+2018-08-30,182,"Kihn and Sons",backlog,in-progress,1
+2018-09-03,111,"Lehner PLC",in-progress,complete,1
+2018-09-05,125,Murphy-Haley,backlog,in-progress,1
+2018-09-07,35,Farrell-Powlowski,backlog,in-progress,1
+2018-09-11,165,"Gaylord and Sons",backlog,in-progress,1
+2018-09-12,106,Waelchi-Wintheiser,backlog,in-progress,1
+2018-09-16,18,"Schoen, Streich and Wolff",in-progress,complete,1
+2018-09-17,149,"Friesen and Sons",backlog,in-progress,1
+2018-09-23,9,Waelchi-Haag,backlog,in-progress,1
+2018-09-28,80,"Roob and Sons",backlog,in-progress,1
+2018-09-29,90,Olson-Jacobson,in-progress,complete,1
+2018-10-01,19,Barrows-Abshire,backlog,in-progress,1
+2018-10-01,38,"Leuschke Group",backlog,in-progress,1
+2018-10-05,168,"Powlowski, Adams and Weimann",backlog,in-progress,1
+2018-10-10,136,"Ferry PLC",backlog,in-progress,1
+2018-10-15,6,Luettgen-Kling,backlog,in-progress,1
+2018-10-15,73,Walsh-Wyman,backlog,in-progress,1
+2018-10-16,36,"Welch, Considine and Tremblay",backlog,in-progress,1
+2018-10-17,28,"Robel Ltd",backlog,in-progress,1
+2018-10-22,55,Roberts-Willms,in-progress,complete,1
+2018-10-22,163,"Marks, Funk and Ullrich",backlog,in-progress,1
+2018-10-23,187,Kutch-Mueller,backlog,in-progress,1
+2018-10-25,79,"Koelpin, Stiedemann and Ratke",backlog,in-progress,1
+2018-10-25,130,"Hessel Group",in-progress,complete,1
+2018-10-28,46,"Mayert and Sons",backlog,in-progress,1
+2018-10-29,174,Mraz-Mills,backlog,in-progress,1
+2018-11-04,126,Wuckert-Champlin,backlog,in-progress,1
+2018-11-05,59,"Collier Ltd",backlog,in-progress,1
+2018-11-06,174,Mraz-Mills,in-progress,complete,1
+2018-11-07,200,"Breitenberg, Waelchi and Murphy",backlog,in-progress,1
+2018-11-10,66,Beatty-Wisozk,in-progress,complete,1
+2018-11-10,143,"O'Kon Group",backlog,in-progress,1
+2018-11-11,26,Ledner-Hoppe,backlog,in-progress,1
+2018-11-11,54,"Ledner, Schmitt and Adams",backlog,in-progress,1
+2018-11-11,101,"Moore, Daugherty and Fadel",backlog,in-progress,1
+2018-11-12,13,"Doyle and Sons",backlog,in-progress,1
+2018-11-13,23,"Wehner, Morissette and Hoppe",backlog,in-progress,1
+2018-11-13,119,"Hoeger, Christiansen and Ward",backlog,in-progress,1
+2018-11-13,120,"Walsh Ltd",backlog,in-progress,1
+2018-11-13,133,"Dickinson PLC",backlog,in-progress,1
+2018-11-13,189,"O'Keefe Inc",backlog,in-progress,1
+2018-11-14,51,Jerde-Hackett,backlog,in-progress,1
+2018-11-14,176,"Krajcik LLC",backlog,in-progress,1
+2018-11-17,158,"Howell, Schuppe and Keeling",backlog,in-progress,1
+2018-11-17,186,Lynch-Keebler,backlog,in-progress,1
+2018-11-20,53,"Leuschke Ltd",in-progress,complete,1
+2018-11-21,128,"Wisozk, Ferry and Padberg",in-progress,complete,1
+2018-11-22,83,"Langosh, Hahn and Ullrich",in-progress,complete,1
+2018-11-23,120,"Walsh Ltd",in-progress,complete,1
+2018-11-23,193,"Moen and Sons",backlog,in-progress,1
+2018-11-24,21,"Weissnat, Lehner and Torp",backlog,in-progress,1
+2018-11-24,94,"Schuppe, Mitchell and Hilll",backlog,in-progress,1
+2018-11-24,168,"Powlowski, Adams and Weimann",in-progress,complete,1
+2018-11-26,74,Veum-Rowe,backlog,in-progress,1
+2018-11-27,27,Schroeder-Blanda,backlog,in-progress,1
+2018-11-28,20,"Schmeler Group",backlog,in-progress,1
+2018-11-28,99,"Greenfelder Inc",backlog,in-progress,1
+2018-11-28,181,McCullough-Spencer,backlog,in-progress,1
+2018-11-28,189,"O'Keefe Inc",in-progress,complete,1
+2018-11-28,200,"Breitenberg, Waelchi and Murphy",in-progress,backlog,1
+2018-11-29,19,Barrows-Abshire,in-progress,complete,1
+2018-11-29,164,Lemke-Heidenreich,backlog,in-progress,1
+2018-11-30,116,Aufderhar-Hahn,backlog,in-progress,1
+2018-11-30,130,"Hessel Group",complete,in-progress,1
+2018-11-30,158,"Howell, Schuppe and Keeling",in-progress,complete,1
+2018-12-01,6,Luettgen-Kling,in-progress,complete,1
+2018-12-01,141,"Crona, Walter and Rutherford",backlog,in-progress,1
+2018-12-02,171,"Torphy Ltd",backlog,in-progress,1
+2018-12-03,195,"Hermann PLC",backlog,in-progress,1
+2018-12-06,85,"Jerde, Breitenberg and Cronin",backlog,in-progress,1
+2018-12-06,104,"Ernser, O'Keefe and Rice",backlog,in-progress,1
+2018-12-07,98,Anderson-Hane,backlog,in-progress,1
+2018-12-07,141,"Crona, Walter and Rutherford",in-progress,complete,1
+2018-12-09,173,"Schumm, Toy and Moore",backlog,in-progress,1
+2018-12-10,24,"Okuneva, Reynolds and Buckridge",in-progress,complete,1
+2018-12-11,27,Schroeder-Blanda,in-progress,complete,1
+2018-12-11,102,"Howell Inc",backlog,in-progress,1
+2018-12-11,177,"Wisoky, Murazik and Sawayn",backlog,in-progress,1
+2018-12-12,138,Berge-Ortiz,backlog,in-progress,1
+2018-12-14,28,"Robel Ltd",in-progress,complete,1
+2018-12-14,178,"O'Kon-Hickle",backlog,in-progress,1
+2018-12-15,14,Jaskolski-Senger,backlog,in-progress,1
+2018-12-15,80,"Roob and Sons",in-progress,complete,1
+2018-12-16,60,Satterfield-Halvorson,backlog,in-progress,1
+2018-12-18,107,"Pfannerstill, Willms and Rutherford",backlog,in-progress,1
+2018-12-18,118,"Casper Ltd",backlog,in-progress,1
+2018-12-19,46,"Mayert and Sons",in-progress,complete,1
+2018-12-20,160,"Watsica LLC",backlog,in-progress,1
+2018-12-21,9,Waelchi-Haag,in-progress,complete,1
+2018-12-22,34,"Deckow, Lindgren and Moen",backlog,in-progress,1
+2018-12-23,118,"Casper Ltd",in-progress,complete,1
+2018-12-23,164,Lemke-Heidenreich,in-progress,backlog,1
+2018-12-24,5,"Kunde Group",backlog,in-progress,1
+2018-12-24,22,"Waters, Lockman and Keebler",backlog,in-progress,1
+2018-12-24,76,Hauck-Huel,backlog,in-progress,1
+2018-12-24,100,"Gusikowski, Lowe and Gutmann",backlog,in-progress,1
+2018-12-25,82,"Walter Ltd",backlog,in-progress,1
+2018-12-26,57,"DuBuque PLC",backlog,in-progress,1
+2018-12-26,71,Dietrich-Ebert,backlog,in-progress,1
+2018-12-26,144,"Abshire, Sipes and O'Kon",backlog,in-progress,1
+2018-12-26,192,"Hirthe and Sons",backlog,in-progress,1
+2018-12-27,14,Jaskolski-Senger,in-progress,complete,1
+2018-12-27,69,"Effertz, Schamberger and Koepp",backlog,in-progress,1
+2018-12-28,49,"Little PLC",backlog,in-progress,1
+2018-12-29,16,Lang-Homenick,backlog,in-progress,1
+2018-12-29,37,Lemke-Jacobs,backlog,in-progress,1
+2018-12-29,96,Kuhlman-Carroll,backlog,in-progress,1
+2018-12-29,124,"Hand, Kautzer and Kunde",backlog,in-progress,1
+2018-12-29,156,"Muller, Will and Kuphal",backlog,in-progress,1
+2018-12-29,185,"Wisozk, Olson and Keebler",backlog,in-progress,1
+2018-12-30,138,Berge-Ortiz,in-progress,complete,1
+2018-12-31,79,"Koelpin, Stiedemann and Ratke",in-progress,complete,1
+2019-01-01,7,"Sanford Ltd",backlog,in-progress,1
+2019-01-01,17,"Price PLC",backlog,in-progress,1
+2019-01-01,21,"Weissnat, Lehner and Torp",in-progress,complete,1
+2019-01-01,71,Dietrich-Ebert,in-progress,complete,1
+2019-01-02,31,Hodkiewicz-Gutkowski,backlog,in-progress,1
+2019-01-02,56,"Schowalter Inc",backlog,in-progress,1
+2019-01-02,132,"Leannon LLC",backlog,in-progress,1
+2019-01-02,163,"Marks, Funk and Ullrich",in-progress,complete,1
+2019-01-02,198,Mitchell-Schoen,backlog,in-progress,1
+2019-01-03,62,"Huels, Hettinger and Boyer",backlog,in-progress,1
+2019-01-03,151,"Christiansen Group",backlog,in-progress,1
+2019-01-03,196,"Williamson, Ratke and Weissnat",backlog,in-progress,1
+2019-01-04,74,Veum-Rowe,in-progress,complete,1
+2019-01-04,159,"Bechtelar, Haley and Hahn",backlog,in-progress,1
+2019-01-05,40,"Prosacco Ltd",backlog,in-progress,1
+2019-01-05,103,Fadel-Wilderman,backlog,in-progress,1
+2019-01-05,137,"Osinski Inc",backlog,in-progress,1
+2019-01-05,199,Bergstrom-Bruen,backlog,in-progress,1
+2019-01-06,192,"Hirthe and Sons",in-progress,complete,1
+2019-01-07,89,"Satterfield and Sons",backlog,in-progress,1
+2019-01-07,198,Mitchell-Schoen,in-progress,complete,1
+2019-01-08,73,Walsh-Wyman,in-progress,complete,1
+2019-01-08,133,"Dickinson PLC",in-progress,complete,1
+2019-01-08,149,"Friesen and Sons",in-progress,complete,1
+2019-01-09,5,"Kunde Group",in-progress,complete,1
+2019-01-09,175,Bauch-Strosin,backlog,in-progress,1
+2019-01-09,178,"O'Kon-Hickle",in-progress,complete,1
+2019-01-10,170,Stracke-Adams,backlog,in-progress,1
+2019-01-10,189,"O'Keefe Inc",complete,in-progress,1
+2019-01-11,3,"Carroll, Lindgren and Schoen",backlog,in-progress,1
+2019-01-11,13,"Doyle and Sons",in-progress,complete,1
+2019-01-11,22,"Waters, Lockman and Keebler",in-progress,backlog,1
+2019-01-11,69,"Effertz, Schamberger and Koepp",in-progress,complete,1
+2019-01-11,94,"Schuppe, Mitchell and Hilll",in-progress,complete,1
+2019-01-11,142,Mayert-Hane,backlog,in-progress,1
+2019-01-12,101,"Moore, Daugherty and Fadel",in-progress,complete,1
+2019-01-12,180,"Ullrich, Blanda and Stokes",backlog,in-progress,1
+2019-01-13,22,"Waters, Lockman and Keebler",backlog,in-progress,1
+2019-01-13,61,Shanahan-Romaguera,backlog,in-progress,1
+2019-01-13,65,"Rohan, Beer and Murray",backlog,in-progress,1
+2019-01-13,68,"Kshlerin, Krajcik and Brown",backlog,in-progress,1
+2019-01-13,129,"Bauch LLC",backlog,in-progress,1
+2019-01-13,146,"Bogan, Hyatt and Robel",backlog,in-progress,1
+2019-01-13,148,"Schmitt Inc",backlog,in-progress,1
+2019-01-13,157,Pagac-Hintz,backlog,in-progress,1
+2019-01-13,196,"Williamson, Ratke and Weissnat",in-progress,complete,1
+2019-01-14,3,"Carroll, Lindgren and Schoen",in-progress,complete,1
+2019-01-14,77,Greenfelder-Okuneva,backlog,in-progress,1
+2019-01-14,112,McKenzie-Hahn,backlog,in-progress,1
+2019-01-14,143,"O'Kon Group",in-progress,complete,1
+2019-01-15,61,Shanahan-Romaguera,in-progress,complete,1
+2019-01-15,152,"Gerlach Inc",backlog,in-progress,1
+2019-01-16,34,"Deckow, Lindgren and Moen",in-progress,complete,1
+2019-01-16,114,"Dicki LLC",backlog,in-progress,1
+2019-01-16,170,Stracke-Adams,in-progress,complete,1
+2019-01-16,185,"Wisozk, Olson and Keebler",in-progress,complete,1
+2019-01-17,96,Kuhlman-Carroll,in-progress,complete,1
+2019-01-17,106,Waelchi-Wintheiser,in-progress,complete,1
+2019-01-17,161,Jaskolski-McClure,backlog,in-progress,1
+2019-01-17,166,Ortiz-Lesch,backlog,in-progress,1
+2019-01-18,7,"Sanford Ltd",in-progress,complete,1
+2019-01-18,75,Kshlerin-Hilll,backlog,in-progress,1
+2019-01-18,108,"Kutch, Altenwerth and Deckow",backlog,in-progress,1
+2019-01-18,114,"Dicki LLC",in-progress,complete,1
+2019-01-18,173,"Schumm, Toy and Moore",in-progress,complete,1
+2019-01-19,49,"Little PLC",in-progress,complete,1
+2019-01-19,102,"Howell Inc",in-progress,complete,1
+2019-01-19,108,"Kutch, Altenwerth and Deckow",in-progress,complete,1
+2019-01-20,67,Champlin-Bosco,backlog,in-progress,1
+2019-01-20,86,Steuber-Miller,backlog,in-progress,1
+2019-01-20,95,Rutherford-Wisoky,backlog,in-progress,1
+2019-01-20,127,"White Ltd",backlog,in-progress,1
+2019-01-20,161,Jaskolski-McClure,in-progress,complete,1
+2019-01-21,37,Lemke-Jacobs,in-progress,complete,1
+2019-01-21,159,"Bechtelar, Haley and Hahn",in-progress,complete,1
+2019-01-22,12,"Moore Ltd",backlog,in-progress,1
+2019-01-22,51,Jerde-Hackett,in-progress,complete,1
+2019-01-22,103,Fadel-Wilderman,in-progress,complete,1
+2019-01-22,148,"Schmitt Inc",in-progress,complete,1
+2019-01-23,12,"Moore Ltd",in-progress,complete,1
+2019-01-23,50,"McLaughlin PLC",backlog,in-progress,1
+2019-01-23,75,Kshlerin-Hilll,in-progress,complete,1
+2019-01-23,195,"Hermann PLC",in-progress,complete,1
+2019-01-24,25,"Ernser, Schroeder and Swaniawski",backlog,in-progress,1
+2019-01-24,115,"Ondricka, Brakus and Littel",backlog,in-progress,1
+2019-01-24,143,"O'Kon Group",complete,in-progress,1
+2019-01-24,175,Bauch-Strosin,in-progress,complete,1
+2019-01-24,189,"O'Keefe Inc",in-progress,complete,1
+2019-01-25,50,"McLaughlin PLC",in-progress,complete,1
+2019-01-25,109,"Heaney, Buckridge and Jast",backlog,in-progress,1
+2019-01-25,123,"Ratke, Powlowski and Altenwerth",backlog,in-progress,1
+2019-01-25,137,"Osinski Inc",in-progress,backlog,1
+2019-01-25,143,"O'Kon Group",in-progress,complete,1
+2019-01-25,179,"Moore, Blanda and Hyatt",backlog,in-progress,1
+2019-01-25,191,Beatty-Larson,backlog,in-progress,1
+2019-01-25,194,"Wolff LLC",backlog,in-progress,1
+2019-01-26,2,"Jacobson, Mertz and Kiehn",backlog,in-progress,1
+2019-01-26,139,"Jacobi PLC",backlog,in-progress,1
+2019-01-26,142,Mayert-Hane,in-progress,complete,1
+2019-01-27,38,"Leuschke Group",in-progress,complete,1
+2019-01-27,78,"Osinski Ltd",backlog,in-progress,1
+2019-01-27,113,"Ziemann, Kutch and Schiller",backlog,in-progress,1
+2019-01-27,145,Cronin-Kulas,backlog,in-progress,1
+2019-01-27,147,"Boehm, West and Oberbrunner",backlog,in-progress,1
+2019-01-27,157,Pagac-Hintz,in-progress,complete,1
+2019-01-28,25,"Ernser, Schroeder and Swaniawski",in-progress,complete,1
+2019-01-28,33,"Bauch, Beahan and Nienow",backlog,in-progress,1
+2019-01-28,42,"Dibbert, Boyle and Hane",backlog,in-progress,1
+2019-01-28,59,"Collier Ltd",in-progress,complete,1
+2019-01-28,67,Champlin-Bosco,in-progress,complete,1
+2019-01-28,166,Ortiz-Lesch,in-progress,complete,1
+2019-01-28,187,Kutch-Mueller,in-progress,complete,1
+2019-01-28,191,Beatty-Larson,in-progress,complete,1
+2019-01-29,76,Hauck-Huel,in-progress,complete,1
+2019-01-29,105,"Haag PLC",backlog,in-progress,1
+2019-01-29,109,"Heaney, Buckridge and Jast",in-progress,complete,1
+2019-01-29,150,"Homenick, Block and Abernathy",backlog,in-progress,1
+2019-01-29,152,"Gerlach Inc",in-progress,backlog,1
+2019-01-29,176,"Krajcik LLC",in-progress,complete,1
+2019-01-29,181,McCullough-Spencer,in-progress,complete,1
+2019-01-29,187,Kutch-Mueller,backlog,in-progress,1
+2019-01-29,187,Kutch-Mueller,complete,in-progress,1
+2019-01-29,187,Kutch-Mueller,in-progress,backlog,1
+2019-01-29,200,"Breitenberg, Waelchi and Murphy",backlog,in-progress,1
+2019-01-30,33,"Bauch, Beahan and Nienow",in-progress,complete,1
+2019-01-30,78,"Osinski Ltd",in-progress,complete,1
+2019-01-30,89,"Satterfield and Sons",in-progress,complete,1
+2019-01-30,92,Breitenberg-Streich,backlog,in-progress,1
+2019-01-30,95,Rutherford-Wisoky,in-progress,complete,1
+2019-01-30,137,"Osinski Inc",backlog,in-progress,1
+2019-01-30,169,Kutch-Nitzsche,backlog,in-progress,1
+2019-01-30,199,Bergstrom-Bruen,in-progress,backlog,1
+2019-01-31,2,"Jacobson, Mertz and Kiehn",in-progress,backlog,1
+2019-01-31,40,"Prosacco Ltd",in-progress,backlog,1
+2019-01-31,42,"Dibbert, Boyle and Hane",in-progress,backlog,1
+2019-01-31,43,Kuphal-Rempel,backlog,in-progress,1
+2019-01-31,81,Smitham-Dickinson,backlog,in-progress,1
+2019-01-31,81,Smitham-Dickinson,in-progress,complete,1
+2019-01-31,86,Steuber-Miller,in-progress,complete,1
+2019-01-31,91,Kuhlman-Parker,backlog,in-progress,1
+2019-01-31,92,Breitenberg-Streich,in-progress,complete,1
+2019-01-31,105,"Haag PLC",in-progress,complete,1
+2019-01-31,113,"Ziemann, Kutch and Schiller",in-progress,complete,1
+2019-01-31,147,"Boehm, West and Oberbrunner",in-progress,complete,1
+2019-01-31,150,"Homenick, Block and Abernathy",in-progress,complete,1
+2019-01-31,152,"Gerlach Inc",backlog,in-progress,1
+2019-01-31,169,Kutch-Nitzsche,in-progress,complete,1
+2019-01-31,180,"Ullrich, Blanda and Stokes",in-progress,complete,1
+2019-01-31,183,"Cassin PLC",backlog,in-progress,1
+2019-02-01,29,Legros-Morissette,backlog,in-progress,1
+2019-02-01,29,Legros-Morissette,in-progress,complete,1
+2019-02-01,30,"Sporer, Gislason and Abshire",backlog,in-progress,1
+2019-02-01,30,"Sporer, Gislason and Abshire",in-progress,complete,1
+2019-02-01,43,Kuphal-Rempel,in-progress,complete,1
+2019-02-01,56,"Schowalter Inc",in-progress,complete,1
+2019-02-01,119,"Hoeger, Christiansen and Ward",in-progress,complete,1
+2019-02-01,137,"Osinski Inc",in-progress,complete,1
+2019-02-01,147,"Boehm, West and Oberbrunner",complete,in-progress,1
+2019-02-01,147,"Boehm, West and Oberbrunner",in-progress,backlog,1
+2019-02-01,190,"Ullrich, Koepp and Ondricka",backlog,in-progress,1
+2019-02-01,190,"Ullrich, Koepp and Ondricka",in-progress,complete,1
